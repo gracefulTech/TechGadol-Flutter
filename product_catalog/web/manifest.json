@@ -1,0 +1,9 @@
+{
+  "name": "Product Catalog",
+  "short_name": "Catalog",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2563EB",
+  "description": "Product catalog with design system"
+}
